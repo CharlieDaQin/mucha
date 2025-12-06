@@ -1,0 +1,17 @@
+{
+  "name": "穆夏展览 · 新艺术运动",
+  "short_name": "穆夏展览",
+  "start_url": ".",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#222222",
+  "lang": "zh-Hans",
+  "icons": [
+    {
+      "src": "assets/images/Alphonse_Mucha_-_Zodiac.jpg",
+      "sizes": "any",
+      "type": "image/jpeg"
+    }
+  ]
+}
